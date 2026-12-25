@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AM Studio — Alex Morgan Portfolio
 
 A premium green & white personal portfolio website built with **HTML5, CSS3, and
@@ -127,3 +128,7 @@ blog with search/filters/pagination, and a localStorage demo admin.
 - No backend, database, real authentication, or message delivery — by design.
 - Admin changes are per-browser only (see localStorage notes above).
 - Placeholder images and fictional content must be replaced before real use.
+=======
+# Hossain-Imam
+# 👋 Hi, I'm Hossain Imam!  ### 💻 Web Developer | Software Developer 🇧🇩  Welcome to my GitHub profile!  - 🌐 Interested in Web Development &amp; Software Engineering. - 💡 Love building creative and innovative projects. - 🚀 Exploring new technologies and programming languages. - 🌱 Always learning and growing as a developer
+>>>>>>> e8cb2b186310d79158d78599848da5304be9077a
