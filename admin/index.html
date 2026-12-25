@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Admin Login | AM Studio</title>
+<meta name="description" content="Visual demo login for the AM Studio frontend-only admin panel.">
+<meta property="og:title" content="Demo Admin Login | AM Studio">
+<meta property="og:description" content="Visual demo login for the AM Studio frontend-only admin panel.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/images/projects/project-1.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/animations.css">
+<link rel="stylesheet" href="../assets/css/dark-mode.css">
+<link rel="stylesheet" href="../assets/css/responsive.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin-body" data-admin-page="login">
+<main class="login-wrap">
+  <div class="login-card">
+    <a class="logo" href="../index.html"><span class="logo-mark">AM</span><span>AM Studio</span></a>
+    <h1>Demo Admin Login</h1>
+    <p>Manage portfolio content in your browser.</p>
+    <div class="demo-note">
+      <strong>Visual demo only.</strong> This login is not real authentication and provides no
+      security — there is no backend. Anyone with these files can open the admin pages.<br><br>
+      Demo email: <strong>demo@amstudio.example</strong><br>
+      Demo password: <strong>demo1234</strong>
+    </div>
+    <form data-login-form novalidate>
+      <div class="form-grid">
+        <div class="field full"><label for="login-email">Email</label>
+          <input id="login-email" name="email" type="email" autocomplete="username" placeholder="demo@amstudio.example" required></div>
+        <div class="field full"><label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="demo1234" required></div>
+      </div>
+      <div class="form-feedback" role="status" aria-live="polite"></div>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Log In</button>
+        <button type="button" class="btn btn-outline" data-enter-demo>Enter Demo</button>
+      </div>
+    </form>
+    <p class="form-note"><a href="../index.html">← Back to website</a></p>
+  </div>
+</main>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/theme.js"></script>
+<script src="../assets/js/admin.js"></script>
+</body>
+</html>

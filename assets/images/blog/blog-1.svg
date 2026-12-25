@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" role="img" aria-label="10 UI/UX Design Principles Every …">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7BC47F"/><stop offset="1" stop-color="#16845B"/></linearGradient></defs>
+<rect width="800" height="560" fill="url(#g)"/>
+<circle cx="656" cy="101" r="190" fill="#ffffff" opacity="0.14"/>
+<circle cx="80" cy="515" r="168" fill="#ffffff" opacity="0.10"/>
+<rect x="64" y="78" width="416" height="336" rx="24" fill="#ffffff" opacity="0.92"/>
+<rect x="104" y="118" width="240" height="18" rx="9" fill="#7BC47F"/>
+<rect x="104" y="168" width="336" height="12" rx="6" fill="#C9DDD2"/>
+<rect x="104" y="207" width="288" height="12" rx="6" fill="#C9DDD2"/>
+<rect x="104" y="269" width="144" height="56" rx="14" fill="#7BC47F"/>
+<circle cx="592" cy="347" r="73" fill="#DDF5E9"/>
+<path d="M544 347 l28 28 l50 -56" stroke="#7BC47F" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="493" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">10 UI/UX Design Principles Every …</text>
+<text x="64" y="526" font-family="Arial, sans-serif" font-size="20" fill="#DDF5E9">UI/UX Design</text>
+</svg>

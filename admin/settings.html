@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Settings — AM Studio Demo Admin</title>
+<meta name="description" content="Frontend-only demo admin panel for the AM Studio portfolio. Changes save to localStorage.">
+<meta property="og:title" content="Website Settings — AM Studio Demo Admin">
+<meta property="og:description" content="Frontend-only demo admin panel for the AM Studio portfolio. Changes save to localStorage.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/images/projects/project-1.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/animations.css">
+<link rel="stylesheet" href="../assets/css/dark-mode.css">
+<link rel="stylesheet" href="../assets/css/responsive.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin-body" data-admin-page="settings">
+<div class="admin-layout">
+  <aside class="admin-sidebar">
+    <a class="logo" href="dashboard.html"><span class="logo-mark">AM</span><span>AM Studio</span></a>
+    <p class="admin-badge">Demo admin — frontend only.<br>Edits save to this browser's localStorage.</p>
+    <nav class="admin-nav" aria-label="Admin navigation">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="projects.html">Projects</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog Posts</a>
+        <a href="settings.html" class="active">Settings</a>
+    </nav>
+    <div class="spacer"></div>
+    <nav class="admin-nav" aria-label="Admin actions">
+      <a href="../index.html">View Website</a>
+      <button type="button" class="btn-mini" data-logout>Log Out (Demo)</button>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </nav>
+  </aside>
+  <div class="admin-main">
+    <div class="admin-head"><div><h1>Website Settings</h1><p>Edit site text and contact details.</p></div></div>
+    <div class="panel">
+      <h2>Website Settings</h2>
+      <p class="form-note">Saved to localStorage and applied to the public pages in this browser.
+      Replace the demo email and WhatsApp number with real details before using this site for real.</p>
+      <form data-settings-form class="form-grid" novalidate>
+        <div class="field full"><label for="set-siteName">Site / brand name</label><input id="set-siteName" name="siteName" type="text"></div>
+        <div class="field full"><label for="set-ownerName">Owner name</label><input id="set-ownerName" name="ownerName" type="text"></div>
+        <div class="field full"><label for="set-title">Professional title</label><input id="set-title" name="title" type="text"></div>
+        <div class="field full"><label for="set-tagline">Tagline</label><input id="set-tagline" name="tagline" type="text"></div>
+        <div class="field full"><label for="set-heroText">Homepage hero paragraph</label><textarea id="set-heroText" name="heroText"></textarea></div>
+        <div class="field full"><label for="set-email">Contact email (replace the demo address)</label><input id="set-email" name="email" type="email"></div>
+        <div class="field full"><label for="set-whatsapp">WhatsApp number, digits only (replace the demo number)</label><input id="set-whatsapp" name="whatsapp" type="tel"></div>
+        <div class="field full"><label for="set-location">Location line</label><input id="set-location" name="location" type="text"></div>
+        <div class="field full"><label for="set-footerText">Footer description</label><textarea id="set-footerText" name="footerText"></textarea></div>
+        <div class="field full form-actions"><button type="submit" class="btn btn-primary">Save Settings</button></div>
+      </form>
+    </div>
+    <div class="panel">
+      <h2>Reset Demo Data</h2>
+      <p>Remove every admin edit stored in this browser and restore the original demo content.</p>
+      <p class="form-note"><button type="button" class="btn btn-danger" data-reset-data>Reset All Demo Data</button></p>
+    </div>
+  </div>
+</div>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/theme.js"></script>
+<script src="../assets/js/admin.js"></script>
+</body>
+</html>
