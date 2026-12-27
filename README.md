@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# AM Studio — Alex Morgan Portfolio
+# Hossain Imam — Hossain Imam Portfolio
 
 A premium green & white personal portfolio website built with **HTML5, CSS3, and
 vanilla JavaScript only**. No PHP, MySQL, Node.js, frameworks, or build tools.
@@ -9,13 +8,13 @@ All content is fictional demo content.
 
 **Option A — VS Code Live Server (recommended for editing)**
 
-1. Open the `alex-portfolio` folder in VS Code.
+1. Open the `hossain-imam-portfolio` folder in VS Code.
 2. Install the *Live Server* extension if you don't have it.
 3. Right-click `index.html` → **Open with Live Server**.
 
 **Option B — any static hosting**
 
-Upload the whole `alex-portfolio` folder to Netlify, Vercel, GitHub Pages,
+Upload the whole `hossain-imam-portfolio` folder to Netlify, Vercel, GitHub Pages,
 Cloudflare Pages, or any web host's public directory. No build step is needed.
 
 **Option C — just open it**
@@ -39,7 +38,7 @@ fallbacks if you are offline. All images are local SVG placeholders.
 ## Demo admin panel
 
 - URL: `admin/index.html`
-- Demo email: `demo@amstudio.example`
+- Demo email: `demo@hossainimam.example`
 - Demo password: `demo1234`
 - Or click **Enter Demo**.
 
@@ -55,11 +54,11 @@ explicit **Yes** confirmation first.
 
 - Default demo content lives in `assets/js/data.js`.
 - Admin edits are saved to the browser's **localStorage** (key
-  `am-studio-data-v1`) and immediately reflected on the public pages **in the
+  `hossain-imam-data-v2`) and immediately reflected on the public pages **in the
   same browser**.
 - Edits do **not** sync to other browsers, devices, or visitors. Clearing site
   data, or **Admin → Settings → Reset All Demo Data**, restores the defaults.
-- Theme choice is stored separately (`am-theme`).
+- Theme choice is stored separately (`hi-theme`).
 - Image uploads in the admin are previewed and stored as data URLs in
   localStorage, so keep them small (under ~700 KB). Permanent image hosting
   requires a backend or an external image service.
@@ -77,7 +76,7 @@ presses Send in their own app.
 ## Customising
 
 1. **Contact details (do this first):** replace the demo email
-   `hello@amstudio.example` and WhatsApp number `1234567890` — either in
+   `hello@hossainimam.example` and WhatsApp number `1234567890` — either in
    Admin → Settings (this browser only) or permanently in
    `assets/js/data.js` under `settings`.
 2. **Content:** edit the arrays in `assets/js/data.js` (services, projects,
@@ -88,14 +87,14 @@ presses Send in their own app.
    `assets/css/dark-mode.css`.
 4. **Images:** replace the SVG placeholders in `assets/images/` with real
    photos (keep the same filenames, or update paths in `data.js` / HTML).
-5. **CV:** replace `assets/files/Alex-Morgan-CV.pdf` with a real CV.
+5. **CV:** replace `assets/files/Hossain-Imam-CV.pdf` with a real CV.
 6. **Domain:** update the URLs in `sitemap.xml` and `robots.txt` to your real
    domain before deploying.
 
 ## Project structure
 
 ```
-alex-portfolio/
+hossain-imam-portfolio/
 ├── index.html  about.html  services.html  portfolio.html
 ├── pricing.html  blog.html  blog-details.html  contact.html
 ├── admin/            Demo admin (login, dashboard, CRUD pages, settings)
@@ -128,7 +127,3 @@ blog with search/filters/pagination, and a localStorage demo admin.
 - No backend, database, real authentication, or message delivery — by design.
 - Admin changes are per-browser only (see localStorage notes above).
 - Placeholder images and fictional content must be replaced before real use.
-=======
-# Hossain-Imam
-# 👋 Hi, I'm Hossain Imam!  ### 💻 Web Developer | Software Developer 🇧🇩  Welcome to my GitHub profile!  - 🌐 Interested in Web Development &amp; Software Engineering. - 💡 Love building creative and innovative projects. - 🚀 Exploring new technologies and programming languages. - 🌱 Always learning and growing as a developer
->>>>>>> e8cb2b186310d79158d78599848da5304be9077a

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace amstudio.example with your real domain before deploying. -->
+<!-- Replace hossainimam.example with your real domain before deploying. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://amstudio.example/index.html</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://amstudio.example/about.html</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://amstudio.example/services.html</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://amstudio.example/portfolio.html</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://amstudio.example/pricing.html</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://amstudio.example/blog.html</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://amstudio.example/blog-details.html</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://amstudio.example/contact.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://hossainimam.example/index.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://hossainimam.example/about.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://hossainimam.example/services.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://hossainimam.example/portfolio.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://hossainimam.example/pricing.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://hossainimam.example/blog.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://hossainimam.example/blog-details.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://hossainimam.example/contact.html</loc><changefreq>monthly</changefreq></url>
 </urlset>

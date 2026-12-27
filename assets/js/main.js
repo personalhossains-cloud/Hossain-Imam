@@ -24,7 +24,7 @@
     });
     var waNumber = String(settings.whatsapp || "").replace(/[^0-9]/g, "");
     document.querySelectorAll("[data-whatsapp-link]").forEach(function (el) {
-      var msg = el.getAttribute("data-whatsapp-link") || "Hi Alex, I'd like to talk about a project.";
+      var msg = el.getAttribute("data-whatsapp-link") || "Hi Hossain, I'd like to talk about a project.";
       el.href = "https://wa.me/" + waNumber + "?text=" + encodeURIComponent(msg);
     });
     document.querySelectorAll(".js-year").forEach(function (el) {

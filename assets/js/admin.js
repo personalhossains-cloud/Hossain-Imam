@@ -12,7 +12,7 @@
    ============================================================ */
 (function () {
   "use strict";
-  var DEMO_EMAIL = "demo@amstudio.example";
+  var DEMO_EMAIL = "demo@hossainimam.example";
   var DEMO_PASSWORD = "demo1234";
   var esc = function (s) { return window.AM.esc(s); };
 

@@ -1,5 +1,5 @@
 /* ============================================================
-   AM Studio — demo content + localStorage store
+   Hossain Imam — demo content + localStorage store
    ------------------------------------------------------------
    The public site renders from this data. The demo admin panel
    saves edits to localStorage (key below); when saved data
@@ -10,19 +10,19 @@
    ============================================================ */
 (function () {
   "use strict";
-  var STORAGE_KEY = "am-studio-data-v1";
+  var STORAGE_KEY = "hossain-imam-data-v2";
   var DEFAULTS = {
   "settings": {
-    "siteName": "AM Studio",
-    "ownerName": "Alex Morgan",
+    "siteName": "Hossain Imam",
+    "ownerName": "Hossain Imam",
     "title": "Creative Designer & Web Developer",
     "tagline": "Designing Digital Experiences That Make Brands Stand Out.",
     "heroHeading": "Crafting Digital Experiences That Make Brands Stand Out.",
-    "heroText": "I'm Alex Morgan, a creative designer and web developer helping ambitious brands build beautiful, functional, and meaningful digital experiences.",
-    "email": "hello@amstudio.example",
+    "heroText": "I'm Hossain Imam, a creative designer and web developer helping ambitious brands build beautiful, functional, and meaningful digital experiences.",
+    "email": "hello@hossainimam.example",
     "whatsapp": "1234567890",
     "location": "Remote — working worldwide",
-    "footerText": "AM Studio is the demo portfolio of Alex Morgan, a creative designer and web developer crafting fresh, human-centred digital experiences."
+    "footerText": "Hossain Imam is a creative designer and web developer crafting fresh, human-centred digital experiences."
   },
   "services": [
     {
@@ -213,7 +213,7 @@
       "company": "GreenLeaf Organics",
       "avatar": "assets/images/clients/client-1.svg",
       "rating": 5,
-      "review": "Alex rebuilt our online store and it finally feels like our brand — fresh, calm, and easy to buy from. Sales from mobile doubled within two months."
+      "review": "Hossain rebuilt our online store and it finally feels like our brand — fresh, calm, and easy to buy from. Sales from mobile doubled within two months."
     },
     {
       "id": "daniel",
@@ -231,7 +231,7 @@
       "company": "Bloom Creative",
       "avatar": "assets/images/clients/client-3.svg",
       "rating": 5,
-      "review": "From logo to launch, everything felt considered. Clients now mention our branding unprompted — that never happened before working with AM Studio."
+      "review": "From logo to launch, everything felt considered. Clients now mention our branding unprompted — that never happened before working with Hossain Imam."
     }
   ],
   "blog": [
@@ -239,7 +239,7 @@
       "id": "ui-ux-principles",
       "title": "10 UI/UX Design Principles Every Designer Should Know",
       "category": "UI/UX Design",
-      "author": "Alex Morgan",
+      "author": "Hossain Imam",
       "date": "2025-11-18",
       "readingTime": "6 min read",
       "image": "assets/images/blog/blog-1.svg",
@@ -271,7 +271,7 @@
       "id": "professional-website",
       "title": "How to Build a Professional Business Website",
       "category": "Web Design",
-      "author": "Alex Morgan",
+      "author": "Hossain Imam",
       "date": "2025-10-27",
       "readingTime": "7 min read",
       "image": "assets/images/blog/blog-2.svg",
@@ -302,7 +302,7 @@
       "id": "responsive-design",
       "title": "Why Responsive Design Matters",
       "category": "Development",
-      "author": "Alex Morgan",
+      "author": "Hossain Imam",
       "date": "2025-10-06",
       "readingTime": "5 min read",
       "image": "assets/images/blog/blog-3.svg",
@@ -332,7 +332,7 @@
       "id": "future-web-design",
       "title": "The Future of Creative Web Design",
       "category": "Trends",
-      "author": "Alex Morgan",
+      "author": "Hossain Imam",
       "date": "2025-09-15",
       "readingTime": "6 min read",
       "image": "assets/images/blog/blog-4.svg",
@@ -362,7 +362,7 @@
       "id": "brand-colors",
       "title": "Choosing the Right Colors for Your Brand",
       "category": "Branding",
-      "author": "Alex Morgan",
+      "author": "Hossain Imam",
       "date": "2025-08-25",
       "readingTime": "5 min read",
       "image": "assets/images/blog/blog-5.svg",

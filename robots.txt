@@ -1,6 +1,6 @@
-# Replace amstudio.example with your real domain before deploying.
+# Replace hossainimam.example with your real domain before deploying.
 User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://amstudio.example/sitemap.xml
+Sitemap: https://hossainimam.example/sitemap.xml

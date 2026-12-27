@@ -109,7 +109,7 @@
       var id = new URLSearchParams(location.search).get("id");
       var post = posts.filter(function (p) { return p.id === id; })[0] || posts[0];
       if (!post) { article.innerHTML = '<p class="empty-note">Article not found.</p>'; return; }
-      document.title = post.title + " — AM Studio Blog";
+      document.title = post.title + " — Hossain Imam Blog";
       var sections = post.sections && post.sections.length ? post.sections :
         [{ heading: "Introduction", paragraphs: [post.excerpt] }];
       var toc = sections.map(function (s, i) {

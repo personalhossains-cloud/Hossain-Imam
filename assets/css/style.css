@@ -1,5 +1,5 @@
 /* ============================================================
-   AM Studio — main stylesheet
+   Hossain Imam — main stylesheet
    Palette + design tokens live in :root; dark-mode.css overrides
    the same variables when html[data-theme="dark"].
    ============================================================ */
@@ -349,3 +349,6 @@ h1,h2,h3,h4{font-family:var(--font-head);line-height:1.15;color:var(--ink)}
 .cursor-dot{width:8px;height:8px;background:var(--green)}
 .cursor-ring{width:36px;height:36px;border:2px solid rgba(22,132,91,.55);transition:width .2s,height .2s}
 @media (pointer:fine){body.custom-cursor .cursor-dot,body.custom-cursor .cursor-ring{display:block}}
+
+/* Hossain Imam logo image (header/footer/admin) */
+.logo-img{width:42px;height:42px;border-radius:12px;flex:none;box-shadow:var(--shadow-sm)}

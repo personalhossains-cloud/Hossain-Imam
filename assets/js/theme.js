@@ -1,10 +1,10 @@
-/* Light/dark mode — persisted in localStorage ("am-theme").
+/* Light/dark mode — persisted in localStorage ("hi-theme").
    A tiny inline-free approach: theme is applied as early as this
    script runs (loaded in <head> with defer=false via normal tag
    order in the page templates is avoided; pages load it first). */
 (function () {
   "use strict";
-  var KEY = "am-theme";
+  var KEY = "hi-theme";
   function preferred() {
     try {
       var saved = localStorage.getItem(KEY);

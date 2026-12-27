@@ -50,7 +50,7 @@
       var get = function (n) { var el = form.querySelector("[name='" + n + "']"); return el ? el.value.trim() : ""; };
       return {
         subject: get("subject"),
-        body: "Hi Alex,\n\n" + get("details") + "\n\n—\nName: " + get("name") +
+        body: "Hi Hossain,\n\n" + get("details") + "\n\n—\nName: " + get("name") +
           "\nEmail: " + get("email") + "\nService: " + get("service") + "\nBudget: " + get("budget")
       };
     }

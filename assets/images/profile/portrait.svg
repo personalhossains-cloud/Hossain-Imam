@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 720 860" role="img" aria-label="Portrait placeholder for Hossain Imam">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DDF5E9"/><stop offset="1" stop-color="#A7DCC0"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16845B"/><stop offset="1" stop-color="#103F32"/></linearGradient></defs>
+<rect width="720" height="860" fill="url(#g)"/>
+<circle cx="360" cy="330" r="235" fill="#ffffff" opacity="0.55"/>
+<circle cx="110" cy="120" r="60" fill="#16845B" opacity="0.18"/><circle cx="625" cy="190" r="42" fill="#16845B" opacity="0.22"/>
+<circle cx="360" cy="315" r="118" fill="#F2C9A4"/>
+<path d="M242 300 C235 185 300 150 360 150 C425 150 488 190 478 300 C460 235 420 215 360 215 C300 215 258 238 242 300Z" fill="#2B2B2B"/>
+<circle cx="318" cy="320" r="10" fill="#17231E"/><circle cx="402" cy="320" r="10" fill="#17231E"/>
+<path d="M322 372 C345 392 378 392 400 372" stroke="#17231E" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M150 860 C165 640 250 540 360 540 C470 540 555 640 570 860Z" fill="url(#s)"/>
+<path d="M315 545 L360 640 L405 545 L378 530 L360 565 L342 530Z" fill="#ffffff"/>
+<rect x="205" y="720" width="310" height="58" rx="29" fill="#ffffff" opacity="0.92"/>
+<text x="360" y="758" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#103F32">Hossain Imam</text>
+</svg>
