@@ -20,7 +20,7 @@
     "heroHeading": "Crafting Digital Experiences That Make Brands Stand Out.",
     "heroText": "I'm Hossain Imam, a creative designer and web developer helping ambitious brands build beautiful, functional, and meaningful digital experiences.",
     "email": "hello@hossainimam.example",
-    "whatsapp": "1234567890",
+    "whatsapp": "8801709038457",
     "location": "Remote — working worldwide",
     "footerText": "Hossain Imam is a creative designer and web developer crafting fresh, human-centred digital experiences."
   },
