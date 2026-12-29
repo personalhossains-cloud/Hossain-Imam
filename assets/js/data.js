@@ -19,7 +19,7 @@
     "tagline": "Designing Digital Experiences That Make Brands Stand Out.",
     "heroHeading": "Crafting Digital Experiences That Make Brands Stand Out.",
     "heroText": "I'm Hossain Imam, a creative designer and web developer helping ambitious brands build beautiful, functional, and meaningful digital experiences.",
-    "email": "hello@hossainimam.example",
+    "email": "personalhossains@gmail.com",
     "whatsapp": "8801709038457",
     "location": "Remote — working worldwide",
     "footerText": "Hossain Imam is a creative designer and web developer crafting fresh, human-centred digital experiences."
@@ -403,6 +403,7 @@
         if (Array.isArray(saved[k])) merged[k] = saved[k];
       });
       if (saved.settings) merged.settings = Object.assign(merged.settings, saved.settings);
+      if (/\.example$/i.test(merged.settings.email || "")) merged.settings.email = DEFAULTS.settings.email;
       return merged;
     } catch (e) { return clone(DEFAULTS); }
   }

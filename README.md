@@ -75,10 +75,10 @@ presses Send in their own app.
 
 ## Customising
 
-1. **Contact details (do this first):** replace the demo email
-   `hello@hossainimam.example` and WhatsApp number `1234567890` — either in
-   Admin → Settings (this browser only) or permanently in
-   `assets/js/data.js` under `settings`.
+1. **Contact details:** the real email `personalhossains@gmail.com` and
+   WhatsApp number are already set. To change them, edit Admin → Settings
+   (this browser only) or permanently in `assets/js/data.js` under
+   `settings`.
 2. **Content:** edit the arrays in `assets/js/data.js` (services, projects,
    pricing, testimonials, blog, settings).
 3. **Colours:** CSS variables at the top of `assets/css/style.css`
