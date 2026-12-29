@@ -33,16 +33,15 @@ fallbacks if you are offline. All images are local SVG placeholders.
 | `about.html` / `services.html` / `portfolio.html` / `pricing.html` / `contact.html` | Full inner pages reusing the same design system |
 | `blog.html` | Blog listing: featured article, search, category filters, pagination |
 | `blog-details.html?id=<slug>` | Article page with table of contents, related posts, share links |
-| `admin/index.html` | Demo admin login |
+| `admin/index.html` | Hossain Imam admin login |
 
-## Demo admin panel
+## Admin panel (Hossain Imam)
 
 - URL: `admin/index.html`
-- Demo email: `demo@hossainimam.example`
-- Demo password: `demo1234`
-- Or click **Enter Demo**.
+- Admin email: `personalhossains@gmail.com`
+- Admin password: the one set in `assets/js/admin.js` (change it there; it is visible in the source, so treat it as a simple gate, not security).
 
-> **This login is a visual demo only.** It is not real authentication and
+> **This login is a simple browser gate only.** It is not real authentication and
 > provides no security — there is no backend, so anyone with these files can
 > open the admin pages. Never put real private data in it.
 
@@ -54,10 +53,10 @@ explicit **Yes** confirmation first.
 
 - Default demo content lives in `assets/js/data.js`.
 - Admin edits are saved to the browser's **localStorage** (key
-  `hossain-imam-data-v2`) and immediately reflected on the public pages **in the
+  `hossain-imam-data-v3`) and immediately reflected on the public pages **in the
   same browser**.
 - Edits do **not** sync to other browsers, devices, or visitors. Clearing site
-  data, or **Admin → Settings → Reset All Demo Data**, restores the defaults.
+  data, or **Admin → Settings → Reset All Website Data**, restores the defaults.
 - Theme choice is stored separately (`hi-theme`).
 - Image uploads in the admin are previewed and stored as data URLs in
   localStorage, so keep them small (under ~700 KB). Permanent image hosting
@@ -97,7 +96,7 @@ presses Send in their own app.
 hossain-imam-portfolio/
 ├── index.html  about.html  services.html  portfolio.html
 ├── pricing.html  blog.html  blog-details.html  contact.html
-├── admin/            Demo admin (login, dashboard, CRUD pages, settings)
+├── admin/            Hossain Imam admin (login, dashboard, CRUD pages, settings)
 ├── assets/
 │   ├── css/          style, responsive, dark-mode, animations, admin
 │   ├── js/           data, main, navigation, theme, animations, projects,
@@ -119,7 +118,7 @@ filtering + details modal, testimonial slider (buttons/dots/swipe/autoplay),
 FAQ accordion, animated counters, scroll-reveal via IntersectionObserver,
 custom cursor on desktop pointers, loading animation, WhatsApp float button,
 back-to-top, validated contact form with mailto/WhatsApp submission, static
-blog with search/filters/pagination, and a localStorage demo admin.
+blog with search/filters/pagination, and a localStorage admin panel.
 `prefers-reduced-motion` is respected throughout.
 
 ## Limitations

@@ -1,7 +1,7 @@
 /* ============================================================
-   Hossain Imam — demo content + localStorage store
+   Hossain Imam — website content + localStorage store
    ------------------------------------------------------------
-   The public site renders from this data. The demo admin panel
+   The public site renders from this data. Hossain Imam's admin panel
    saves edits to localStorage (key below); when saved data
    exists it overrides these defaults, so admin changes show
    on the public pages in the same browser.
@@ -10,7 +10,7 @@
    ============================================================ */
 (function () {
   "use strict";
-  var STORAGE_KEY = "hossain-imam-data-v2";
+  var STORAGE_KEY = "hossain-imam-data-v3";
   var DEFAULTS = {
   "settings": {
     "siteName": "Hossain Imam",
@@ -235,6 +235,46 @@
     }
   ],
   "blog": [
+    {
+        "id": "three-years-freelance-lessons",
+        "title": "What Three Years of Freelance Design and Video Editing Taught Me",
+        "category": "UI/UX Design",
+        "author": "Hossain Imam",
+        "date": "2026-12-29",
+        "readingTime": "5 min read",
+        "image": "assets/images/blog/blog-2.svg",
+        "excerpt": "Three years of freelancing from Natore taught me that good design is not decoration — it is clarity, honesty, and work a client can actually use.",
+        "sections": [
+            {
+                "heading": "Clarity beats decoration",
+                "paragraphs": [
+                    "When I started freelancing in 2023, I thought a beautiful screen was the whole job. Three years of UI/UX design and video editing taught me something simpler: if a visitor cannot tell what to do next within a few seconds, the design is not finished, no matter how good it looks.",
+                    "Now I start every project by asking what the page, app, or video must help someone do. The colours, layout, and animation come after that answer, not before it."
+                ]
+            },
+            {
+                "heading": "Real content makes real design",
+                "paragraphs": [
+                    "Placeholder text and stock images can make any layout look clean. Real names, real photos, real prices, and real contact details are harder — they are uneven, sometimes long, and always honest. That is exactly why they work.",
+                    "Building my own portfolio taught me this again. Replacing demo content with my real photo, my real email, and my true three years of experience made the site smaller in claims and stronger in trust."
+                ]
+            },
+            {
+                "heading": "Video taught me pacing",
+                "paragraphs": [
+                    "Video editing changed how I design interfaces. A cut that arrives half a second late feels wrong; so does a button that responds slowly, a form that stays silent, or a page that loads without feedback.",
+                    "Good pacing is respect for the other person's time. In design and in video, I now check every transition and ask: does this help the story move, or is it only showing off?"
+                ]
+            },
+            {
+                "heading": "Small, honest, finished",
+                "paragraphs": [
+                    "The biggest lesson is to finish small and honest rather than promise big and vague. A fast static website, a clear CV, a blog post that says something true — these compound.",
+                    "If you are building your first portfolio or business website, start with what is real about your work today. You can grow the claims as the work grows. That is the standard I am holding my own site to, and it is the standard I bring to client work."
+                ]
+            }
+        ]
+    },
     {
       "id": "ui-ux-principles",
       "title": "10 UI/UX Design Principles Every Designer Should Know",

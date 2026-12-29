@@ -1,9 +1,9 @@
 /* ============================================================
-   Demo admin panel (frontend only)
+   Hossain Imam admin panel (frontend only)
    ------------------------------------------------------------
-   Login is a VISUAL DEMO only — it is not real authentication
-   and provides no security. Anyone with the files can open
-   these pages. Content edits are saved to localStorage in
+   Login is a simple browser gate for Hossain Imam — it is
+   not server authentication and provides no real security.
+   Anyone with the files can open these pages. Content edits are saved to localStorage in
    this browser and reflected on the public pages.
    Image uploads are read as data URLs and stored in
    localStorage (small images only); permanent image hosting
@@ -12,8 +12,8 @@
    ============================================================ */
 (function () {
   "use strict";
-  var DEMO_EMAIL = "demo@hossainimam.example";
-  var DEMO_PASSWORD = "demo1234";
+  var ADMIN_EMAIL = "personalhossains@gmail.com";
+  var ADMIN_PASSWORD = "demo1234";
   var esc = function (s) { return window.AM.esc(s); };
 
   /* ---------- toast + confirm dialog ---------- */
@@ -62,28 +62,26 @@
       var form = document.querySelector("[data-login-form]");
       var feedback = document.querySelector(".form-feedback");
       function enter() {
-        sessionStorage.setItem("am-admin-demo", "1");
+        sessionStorage.setItem("hi-admin", "1");
         location.href = "dashboard.html";
       }
       if (form) form.addEventListener("submit", function (e) {
         e.preventDefault();
         var email = form.querySelector("[name='email']").value.trim();
         var pass = form.querySelector("[name='password']").value;
-        if (email === DEMO_EMAIL && pass === DEMO_PASSWORD) { enter(); return; }
+        if (email === ADMIN_EMAIL && pass === ADMIN_PASSWORD) { enter(); return; }
         feedback.className = "form-feedback error";
-        feedback.textContent = "Those demo credentials don't match. Use the demo login shown above.";
+        feedback.textContent = "That email or password doesn't match Hossain Imam's admin login.";
       });
-      var demoBtn = document.querySelector("[data-enter-demo]");
-      if (demoBtn) demoBtn.addEventListener("click", enter);
       return;
     }
 
-    /* Demo gate: bounce to login if the demo session flag is absent.
+    /* Admin gate: bounce to login if the admin session flag is absent.
        (Visual only — not security.) */
-    if (!sessionStorage.getItem("am-admin-demo")) { location.href = "index.html"; return; }
+    if (!sessionStorage.getItem("hi-admin")) { location.href = "index.html"; return; }
     var logout = document.querySelector("[data-logout]");
     if (logout) logout.addEventListener("click", function () {
-      sessionStorage.removeItem("am-admin-demo");
+      sessionStorage.removeItem("hi-admin");
       location.href = "index.html";
     });
 
@@ -298,7 +296,7 @@
           var target = data[cfg.key].filter(function (i) { return i.id === delBtn.getAttribute("data-delete"); })[0];
           var name = target ? (target.title || target.name || cfg.label) : cfg.label;
           confirmYes("Delete this " + cfg.label.toLowerCase() + "?",
-            '“' + name + '” will be removed from the demo data in this browser. This cannot be undone.',
+            '“' + name + '” will be removed from the website data in this browser. This cannot be undone.',
             function () {
               data[cfg.key] = data[cfg.key].filter(function (i) { return i.id !== delBtn.getAttribute("data-delete"); });
               persist(cfg.label + " deleted.");
@@ -354,11 +352,11 @@
       }
       var resetBtn = document.querySelector("[data-reset-data]");
       if (resetBtn) resetBtn.addEventListener("click", function () {
-        confirmYes("Reset all demo data?",
-          "All admin edits stored in this browser will be removed and the original demo content restored.",
+        confirmYes("Reset all website data?",
+          "All admin edits stored in this browser will be removed and the original website content restored.",
           function () {
             window.AMStore.reset();
-            toast("Demo data reset to defaults.");
+            toast("Website data reset to defaults.");
             setTimeout(function () { location.reload(); }, 700);
           });
       });
